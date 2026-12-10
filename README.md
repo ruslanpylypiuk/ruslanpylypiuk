@@ -11,10 +11,10 @@
 
 I build and run the infrastructure that puts large language models into production. From GPU nodes and model servers to the gateway, metrics and cost controls around them
 
+- **Platform & IaC** - Terraform / Terragrunt, multi-account AWS, ECS & EKS, GitHub Actions / GitLab / Bitbucket CI, OIDC everywhere
 - **LLM serving** - vLLM / Triton on GPU Kubernetes (EKS), autoscaling incl. scale-to-zero, quantized models, KV-cache & prefix-cache tuning
 - **LLM gateways** - OpenAI-compatible routing, fallbacks, rate limiting, guardrails, token accounting
-- **Observability** - Prometheus / Grafana dashboards for TTFT, tokens/s, queue depth, GPU utilization; SLOs and sane alerting
-- **Platform & IaC** - Terraform / Terragrunt, multi-account AWS, ECS & EKS, GitHub Actions / GitLab / Bitbucket CI, OIDC everywhere
+- **Observability** - Prometheus, Grafana, ELK, OpenTelemetry, Datadog, Sentry
 - **Cloud cost** - GPU right-sizing, spot, cost-anomaly triage, cost-per-1M-tokens as a first-class metric
 - **Security** - least-privilege IAM, secrets management, automated security audits
 
