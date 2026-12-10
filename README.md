@@ -9,7 +9,7 @@
 
 ### What I do
 
-I build and run the infrastructure that puts large language models into production. From GPU nodes and model servers to the gateway, metrics and cost controls around them
+I design, build and run cloud infrastructure: multi-account AWS platforms, Kubernetes, infrastructure as code, CI/CD, observability, security and cost control. Today a big part of that work is AI infrastructure: GPU nodes, LLM serving, gateways and the metrics and cost controls that keep large language models reliable in production.
 
 - **Platform & IaC** - Terraform / Terragrunt, multi-account AWS, ECS & EKS, GitHub Actions / GitLab / Bitbucket CI, OIDC everywhere
 - **LLM serving** - vLLM / Triton on GPU Kubernetes (EKS), autoscaling incl. scale-to-zero, quantized models, KV-cache & prefix-cache tuning
