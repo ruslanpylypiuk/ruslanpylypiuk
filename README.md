@@ -15,7 +15,7 @@ I design, build and run cloud infrastructure: multi-account AWS platforms, Kuber
 - **LLM serving** - vLLM / Triton on GPU Kubernetes (EKS), autoscaling incl. scale-to-zero, quantized models, KV-cache & prefix-cache tuning
 - **LLM gateways** - OpenAI-compatible routing, fallbacks, rate limiting, guardrails, token accounting
 - **Observability** - Prometheus, Grafana, ELK, OpenTelemetry, Datadog, Sentry
-- **Cloud cost** - GPU right-sizing, spot, cost-anomaly triage, cost-per-1M-tokens as a first-class metric
+- **Cloud cost** - AWS bill reviews and cost-anomaly triage, right-sizing compute and databases, Savings Plans / Reserved Instances, Spot and Graviton, autoscaling and scheduled shutdowns of non-prod, cleanup of idle resources (load balancers, NAT, snapshots, S3 lifecycle), avoiding extended-support fees, tagging and cost allocation; for AI workloads: GPU right-sizing, scale-to-zero and cost-per-1M-tokens as a first-class metric
 - **Security** - least-privilege IAM, secrets management, automated security audits
 
 ### Skills
