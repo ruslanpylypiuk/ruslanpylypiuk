@@ -5,14 +5,6 @@
   <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=20&pause=1200&color=58A6FF&center=true&vCenter=true&width=640&lines=Serving+LLMs+on+GPU+Kubernetes;vLLM+%C2%B7+LLM+gateways+%C2%B7+observability;Terraform+%C2%B7+AWS+%C2%B7+EKS+%C2%B7+CI%2FCD;Making+inference+fast%2C+reliable+and+cheap" alt="typing banner" />
 </p>
 
-<p align="center">
-  <img src="https://img.shields.io/badge/Focus-LLMOps-8A2BE2?style=flat-square" />
-  <img src="https://img.shields.io/badge/Cloud-AWS-FF9900?style=flat-square&logo=amazonwebservices&logoColor=white" />
-  <img src="https://img.shields.io/badge/IaC-Terraform-7B42BC?style=flat-square&logo=terraform&logoColor=white" />
-  <img src="https://img.shields.io/badge/Orchestration-Kubernetes-326CE5?style=flat-square&logo=kubernetes&logoColor=white" />
-  <img src="https://img.shields.io/badge/Open%20to-opportunities-2ea44f?style=flat-square" />
-</p>
-
 ---
 
 ### What I do
