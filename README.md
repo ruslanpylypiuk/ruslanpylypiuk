@@ -17,14 +17,14 @@
 
 ### 🧠 What I do
 
-I build and run the infrastructure that puts large language models into production — from GPU nodes and model servers to the gateway, metrics and cost controls around them.
+I build and run the infrastructure that puts large language models into production. From GPU nodes and model servers to the gateway, metrics and cost controls around them
 
-- 🚀 **LLM serving** — vLLM / Triton on GPU Kubernetes (EKS), autoscaling incl. scale-to-zero, quantized models, KV-cache & prefix-cache tuning
-- 🛡️ **LLM gateways** — OpenAI-compatible routing, fallbacks, rate limiting, guardrails, token accounting
-- 📈 **Observability** — Prometheus / Grafana dashboards for TTFT, tokens/s, queue depth, GPU utilization; SLOs and sane alerting
-- 🏗️ **Platform & IaC** — Terraform / Terragrunt, multi-account AWS, ECS & EKS, GitHub Actions / GitLab / Bitbucket CI, OIDC everywhere
-- 💸 **Cloud cost** — GPU right-sizing, spot, cost-anomaly triage, cost-per-1M-tokens as a first-class metric
-- 🔐 **Security** — least-privilege IAM, secrets management, automated security audits
+- 🚀 **LLM serving** - vLLM / Triton on GPU Kubernetes (EKS), autoscaling incl. scale-to-zero, quantized models, KV-cache & prefix-cache tuning
+- 🛡️ **LLM gateways** - OpenAI-compatible routing, fallbacks, rate limiting, guardrails, token accounting
+- 📈 **Observability** - Prometheus / Grafana dashboards for TTFT, tokens/s, queue depth, GPU utilization; SLOs and sane alerting
+- 🏗️ **Platform & IaC** - Terraform / Terragrunt, multi-account AWS, ECS & EKS, GitHub Actions / GitLab / Bitbucket CI, OIDC everywhere
+- 💸 **Cloud cost** - GPU right-sizing, spot, cost-anomaly triage, cost-per-1M-tokens as a first-class metric
+- 🔐 **Security** - least-privilege IAM, secrets management, automated security audits
 
 ### 🛠️ Toolbox
 
@@ -76,13 +76,6 @@ principles:
   - least privilege by default: OIDC, short-lived creds, no static keys
   - cost is a feature: scale-to-zero, spot, right-sized GPUs
 ```
-
-### 📊 GitHub stats
-
-<p align="center">
-  <img height="165" src="https://github-readme-stats.vercel.app/api?username=ruslanpylypiuk&show_icons=true&theme=github_dark&hide_border=true&count_private=true" />
-  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=ruslanpylypiuk&layout=compact&theme=github_dark&hide_border=true" />
-</p>
 
 ---
 
