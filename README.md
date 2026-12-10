@@ -1,4 +1,4 @@
-<h1 align="center">Hi, I'm Ruslan 👋</h1>
+<h1 align="center">Hi, I'm Ruslan</h1>
 <h3 align="center">DevOps &amp; AI Infrastructure Engineer · LLMOps</h3>
 
 <p align="center">
@@ -19,14 +19,14 @@
 
 I build and run the infrastructure that puts large language models into production. From GPU nodes and model servers to the gateway, metrics and cost controls around them
 
-- 🚀 **LLM serving** - vLLM / Triton on GPU Kubernetes (EKS), autoscaling incl. scale-to-zero, quantized models, KV-cache & prefix-cache tuning
-- 🛡️ **LLM gateways** - OpenAI-compatible routing, fallbacks, rate limiting, guardrails, token accounting
-- 📈 **Observability** - Prometheus / Grafana dashboards for TTFT, tokens/s, queue depth, GPU utilization; SLOs and sane alerting
-- 🏗️ **Platform & IaC** - Terraform / Terragrunt, multi-account AWS, ECS & EKS, GitHub Actions / GitLab / Bitbucket CI, OIDC everywhere
-- 💸 **Cloud cost** - GPU right-sizing, spot, cost-anomaly triage, cost-per-1M-tokens as a first-class metric
-- 🔐 **Security** - least-privilege IAM, secrets management, automated security audits
+- **LLM serving** - vLLM / Triton on GPU Kubernetes (EKS), autoscaling incl. scale-to-zero, quantized models, KV-cache & prefix-cache tuning
+- **LLM gateways** - OpenAI-compatible routing, fallbacks, rate limiting, guardrails, token accounting
+- **Observability** - Prometheus / Grafana dashboards for TTFT, tokens/s, queue depth, GPU utilization; SLOs and sane alerting
+- **Platform & IaC** - Terraform / Terragrunt, multi-account AWS, ECS & EKS, GitHub Actions / GitLab / Bitbucket CI, OIDC everywhere
+- **Cloud cost** - GPU right-sizing, spot, cost-anomaly triage, cost-per-1M-tokens as a first-class metric
+- **Security** - least-privilege IAM, secrets management, automated security audits
 
-### 🛠️ Toolbox
+### Toolbox
 
 **Cloud & Infra**<br/>
 <img src="https://img.shields.io/badge/AWS-232F3E?style=for-the-badge&logo=amazonwebservices&logoColor=white" />
@@ -57,25 +57,6 @@ I build and run the infrastructure that puts large language models into producti
 <img src="https://img.shields.io/badge/Bash-4EAA25?style=for-the-badge&logo=gnubash&logoColor=white" />
 <img src="https://img.shields.io/badge/HCL-844FBA?style=for-the-badge&logo=terraform&logoColor=white" />
 <img src="https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white" />
-
-### 📌 Featured projects
-
-| Project | What it is |
-|---|---|
-| [**llm-gateway**](https://github.com/ruslanpylypiuk/llm-gateway) | OpenAI-compatible LLM gateway: model routing, fallback, per-key rate limits, streaming, Prometheus metrics + Grafana |
-| [**eks-gpu-llm-inference**](https://github.com/ruslanpylypiuk/eks-gpu-llm-inference) | Terraform for EKS with GPU (L4) node groups + NVIDIA plugin, and vLLM manifests with autoscaling & monitoring |
-| [**llm-loadtest**](https://github.com/ruslanpylypiuk/llm-loadtest) | Load tester for OpenAI-compatible endpoints: TTFT, ITL, tokens/s, p50/p99, goodput vs SLO, cost per 1M tokens |
-
-### ⚙️ How I work
-
-```yaml
-principles:
-  - measure first: TTFT, tokens/s and $/1M tokens beat gut feeling
-  - everything as code: infra, dashboards, alerts, pipelines
-  - boring & reliable > clever: fewer moving parts, clear runbooks
-  - least privilege by default: OIDC, short-lived creds, no static keys
-  - cost is a feature: scale-to-zero, spot, right-sized GPUs
-```
 
 ---
 
