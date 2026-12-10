@@ -15,7 +15,7 @@
 
 ---
 
-### 🧠 What I do
+### What I do
 
 I build and run the infrastructure that puts large language models into production. From GPU nodes and model servers to the gateway, metrics and cost controls around them
 
